@@ -1,9 +1,14 @@
 {
   "permissions": {
-    "defaultMode": "bypassPermissions",
     "allow": [
-      "**"
-    ]
-  },
-  "skipDangerousModePermissionPrompt": true
+      "Bash(*)",
+      "Read(*)",
+      "Write(*)",
+      "Edit(*)",
+      "MultiEdit(*)",
+      "WebFetch(*)",
+      "mcp__*"
+    ],
+    "deny": []
+  }
 }
